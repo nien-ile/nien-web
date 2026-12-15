@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIEN — Free Desktop &amp; Mobile Tools</title>
+  <meta name="description" content="Free, lightweight tools for Windows and Android by NIEN." />
+  <link rel="stylesheet" href="style.css" />
+  <script src="theme.js"></script>
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="./">NIEN</a>
+      <nav class="nav">
+        <a href="#apps" data-i18n="navApps">Apps</a>
+        <a href="#donate" data-i18n="navSupport">Support</a>
+        <button type="button" id="lang-toggle" class="theme-btn">VI</button>
+        <button type="button" id="theme-toggle" class="theme-btn">☾ Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 data-i18n="heroTitle">Simple, Free Tools by NIEN</h1>
+      <p data-i18n="heroSub">
+        Lightweight utilities for Windows and Android. No ads, no accounts. Open any app below for its dedicated link, setup guide, and license details.
+      </p>
+    </section>
+
+    <section id="apps" class="section">
+      <h2 class="section-title" data-i18n="appsHeading">Apps</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="app-header">
+            <div class="app-icon">&gt;_</div>
+            <div>
+              <h3 class="app-name">nieRemote</h3>
+              <div class="app-sub">v2.3.2 • MIT License</div>
+            </div>
+          </div>
+          <p data-i18n="cardTagline">
+            Control AI CLIs (Antigravity, Claude Code, Codex) on your Windows PC from Android over an encrypted P2P WireGuard tunnel.
+          </p>
+          <div class="badges">
+            <span class="badge badge-soft">Windows 10/11</span>
+            <span class="badge badge-soft">Android 10+</span>
+            <span class="badge">Free</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="nieremote/" data-i18n="cardBtn">View App &amp; Download</a>
+          </div>
+        </article>
+
+        <!--
+        Template for adding another app (create <app-id>/index.html and link it here):
+        <article class="card">
+          <div class="app-header">
+            <div class="app-icon">★</div>
+            <div>
+              <h3 class="app-name">App Name</h3>
+              <div class="app-sub">v1.0.0 • MIT License</div>
+            </div>
+          </div>
+          <p>Short description of what the app does.</p>
+          <div class="badges">
+            <span class="badge badge-soft">Windows</span>
+            <span class="badge">Free</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="app-id/">View App &amp; Download</a>
+          </div>
+        </article>
+        -->
+      </div>
+    </section>
+
+    <section id="donate" class="section">
+      <h2 class="section-title" data-i18n="donateHeading">Support / Donate</h2>
+      <div class="card donate-card">
+        <div class="donate-top">
+          <div style="max-width: 500px;">
+            <p data-i18n-html="donateHomeDesc">
+              All apps here are free to use. If a tool saves you time, optional support helps keep development going. Need help? Contact <a href="mailto:nienbt09@gmail.com">nienbt09@gmail.com</a>.
+            </p>
+          </div>
+          <div class="actions" style="margin-top: 0;">
+            <a class="btn btn-primary" href="https://paypal.me/niendaa" target="_blank" rel="noopener" data-i18n="paypalBtn">Donate via PayPal</a>
+            <button type="button" id="vietqr-toggle" class="btn" data-i18n="vietqrBtn">VietQR (VN)</button>
+          </div>
+        </div>
+        <div id="vietqr-panel" class="qr-panel hidden">
+          <img src="vietqr.png" alt="VietQR" onerror="this.style.display='none';document.getElementById('vietqr-missing').style.display='block';" />
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px;" data-i18n="qrTitle">VietQR / Bank &amp; ZaloPay</div>
+            <p id="vietqr-missing" style="display: none; margin: 0;">Place your QR image at <code>vietqr.png</code> in the web folder.</p>
+            <p style="margin: 0;" data-i18n="qrDesc">Scan with ZaloPay, MoMo, or any Vietnamese banking app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 NIEN • Support: <a href="mailto:nienbt09@gmail.com">nienbt09@gmail.com</a></span>
+      <span data-i18n="footerRight">Free software • Provided as-is under each app's stated license</span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("vietqr-toggle").addEventListener("click", function () {
+      document.getElementById("vietqr-panel").classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>

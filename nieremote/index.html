@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nieRemote — NIEN</title>
+  <meta name="description" content="Remote control for Windows AI CLIs (Antigravity, Claude Code, Codex) from Android." />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../theme.js"></script>
+  <script src="../i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../">NIEN</a>
+      <nav class="nav">
+        <a href="../#apps" data-i18n="navApps">Apps</a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="#license" data-i18n="navLicense">License</a>
+        <a href="#donate" data-i18n="navSupport">Support</a>
+        <button type="button" id="lang-toggle" class="theme-btn">VI</button>
+        <button type="button" id="theme-toggle" class="theme-btn">☾ Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: 26px;">
+    <div class="breadcrumb"><a href="../">NIEN</a> / nieRemote</div>
+
+    <section class="detail-hero">
+      <div class="app-header">
+        <div class="app-icon">&gt;_</div>
+        <div>
+          <h1>nieRemote</h1>
+          <div class="app-sub" data-i18n="nrMeta">Version 2.3.2 • Windows 10/11 (64-bit) &amp; Android 10+ • Free &amp; Open Source (MIT)</div>
+        </div>
+      </div>
+      <p data-i18n-html="nrLead">
+        Control AI command-line assistants running on your Windows PC (<strong>Antigravity</strong>, <strong>Claude Code</strong>, <strong>OpenAI Codex</strong>, or custom CLIs) from your Android phone over an encrypted peer-to-peer WireGuard tunnel. No account or port forwarding required.
+      </p>
+      <div class="actions">
+        <!-- Replace with your GitHub Releases URLs when publishing -->
+        <a class="btn btn-primary" href="https://github.com/YOUR_USER/nieRemote/releases/latest/download/nieRemote-PC.zip" target="_blank" rel="noopener" data-i18n="dlWin">
+          Download Windows (nieRemote-PC.zip)
+        </a>
+        <a class="btn" href="https://github.com/YOUR_USER/nieRemote/releases/latest/download/nieRemote.apk" target="_blank" rel="noopener" data-i18n="dlAnd">
+          Download Android (nieRemote.apk)
+        </a>
+      </div>
+    </section>
+
+    <div class="detail-grid">
+      <section class="card">
+        <h2 data-i18n="featTitle">Features</h2>
+        <ul>
+          <li data-i18n-html="feat1"><strong>One-time QR pairing:</strong> Scan the QR code shown on your PC; no login or cloud account needed.</li>
+          <li data-i18n-html="feat2"><strong>Up to 4 AI CLIs:</strong> Switch between Antigravity, Claude, Codex, or a second Codex account (<code>CODEX_HOME</code>).</li>
+          <li data-i18n-html="feat3"><strong>Full terminal control:</strong> Send prompts, attach up to 5 images, run slash commands (<code>/</code>), check usage quota, and approve or deny prompts remotely.</li>
+          <li data-i18n-html="feat4"><strong>Work mode &amp; Auto-approve:</strong> Let the AI run and auto-approve safe prompts while still asking confirmation for dangerous commands.</li>
+        </ul>
+      </section>
+
+      <section id="install" class="card">
+        <h2 data-i18n="instTitle">How to Install &amp; Use</h2>
+        <ol>
+          <li data-i18n-html="inst1"><strong>Prerequisite:</strong> Install and sign in to at least one AI CLI (<code>agy</code>, <code>claude</code>, or <code>codex</code>) on your Windows PC.</li>
+          <li data-i18n-html="inst2"><strong>PC setup:</strong> Download <code>nieRemote-PC.zip</code>, extract the folder, and run <code>nieRemote-PC.exe</code>. A QR code appears automatically.</li>
+          <li data-i18n-html="inst3"><strong>Android setup:</strong> Install <code>nieRemote.apk</code> on Android 10+ (allow installing from this source if prompted).</li>
+          <li data-i18n-html="inst4"><strong>Pair &amp; start:</strong> Open <strong>nieRemote</strong> on Android, scan the QR code, pick a working folder, and tap <strong>Start</strong>.</li>
+        </ol>
+        <div class="note" data-i18n-html="noteSmart">
+          <strong>Windows SmartScreen:</strong> On first launch, if Windows shows <em>"Windows protected your PC"</em>, click <strong>More info</strong> → <strong>Run anyway</strong>.
+        </div>
+        <div class="note" data-i18n-html="noteBat">
+          <strong>Android battery:</strong> On Xiaomi, Oppo, Realme, or Vivo, allow notifications and set battery usage to <em>Unrestricted</em> for stable background connection.
+        </div>
+      </section>
+    </div>
+
+    <section id="license" class="card" style="margin-bottom: 24px;">
+      <h2 data-i18n="licTitle">License &amp; Third-Party Notices</h2>
+      <p data-i18n-html="licLead">
+        <strong>nieRemote</strong> is licensed under the <strong>MIT License</strong> (Copyright © 2026 nien). You are free to use, copy, modify, and distribute it in accordance with the MIT License terms.
+      </p>
+      <ul>
+        <li data-i18n-html="lic1"><strong>tailcat:</strong> WireGuard-based P2P/DERP tunneling binary bundled for transport.</li>
+        <li data-i18n-html="lic2"><strong>pywinpty / WinPTY:</strong> Windows pseudo-console library (MIT License).</li>
+        <li data-i18n-html="lic3"><strong>JetBrains Mono:</strong> Terminal display font (SIL Open Font License 1.1).</li>
+        <li data-i18n-html="lic4"><strong>OkHttp:</strong> Android HTTP/WebSocket client (Apache License 2.0).</li>
+        <li data-i18n-html="lic5"><strong>Google ML Kit Code Scanner:</strong> QR scanning via Google Play Services (subject to Google APIs Terms of Service).</li>
+        <li data-i18n-html="lic6"><strong>Trademark notice:</strong> Antigravity, Claude Code, and OpenAI Codex are trademarks of their respective owners. nieRemote is an independent tool and is not affiliated with or endorsed by Google, Anthropic, or OpenAI.</li>
+      </ul>
+    </section>
+
+    <section id="donate" style="margin-bottom: 24px;">
+      <h2 class="section-title" data-i18n="donateHeading">Support / Donate</h2>
+      <div class="card donate-card">
+        <div class="donate-top">
+          <div style="max-width: 500px;">
+            <p data-i18n-html="donateAppDesc">
+              nieRemote is free to use. If it saves you time, optional support helps keep development going. Need help? Contact <a href="mailto:nienbt09@gmail.com">nienbt09@gmail.com</a>.
+            </p>
+          </div>
+          <div class="actions" style="margin-top: 0;">
+            <a class="btn btn-primary" href="https://paypal.me/niendaa" target="_blank" rel="noopener" data-i18n="paypalBtn">Donate via PayPal</a>
+            <button type="button" id="vietqr-toggle" class="btn" data-i18n="vietqrBtn">VietQR (VN)</button>
+          </div>
+        </div>
+        <div id="vietqr-panel" class="qr-panel hidden">
+          <img src="../vietqr.png" alt="VietQR" onerror="this.style.display='none';document.getElementById('vietqr-missing').style.display='block';" />
+          <div>
+            <div style="font-weight: 600; margin-bottom: 4px;" data-i18n="qrTitle">VietQR / Bank &amp; ZaloPay</div>
+            <p id="vietqr-missing" style="display: none; margin: 0;">Place your QR image at <code>vietqr.png</code> in the web root folder.</p>
+            <p style="margin: 0;" data-i18n="qrDesc">Scan with ZaloPay, MoMo, or any Vietnamese banking app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span><a href="../" data-i18n="backLink">← Back to NIEN</a></span>
+      <span>© 2026 NIEN • Support: <a href="mailto:nienbt09@gmail.com">nienbt09@gmail.com</a></span>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("vietqr-toggle").addEventListener("click", function () {
+      document.getElementById("vietqr-panel").classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
