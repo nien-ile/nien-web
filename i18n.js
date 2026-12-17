@@ -8,7 +8,13 @@
       navLicense: "License",
       heroTitle: "Simple, Free Tools by NIEN",
       heroSub:
-        "Lightweight utilities for Windows and Android. No ads, no accounts. Open any app below for its dedicated link, setup guide, and license details.",
+        "Free tools for your browser, Windows and Android. No ads or accounts required.",
+      learnIntro: "Build a system, simulate traffic and see what happens when a server fails. Try 20 guided scenarios in Vietnamese.",
+      learnInstall: "No installation",
+      learnFree: "Free",
+      learnStart: "Start learning",
+      learnOpen: "Open simulator",
+      learnNotices: "Third-party licenses",
       appsHeading: "Apps",
       cardTagline:
         "Control AI CLIs (Antigravity, Claude Code, Codex) on your Windows PC from Android over an encrypted P2P WireGuard tunnel.",
@@ -60,7 +66,13 @@
       navLicense: "Bản quyền",
       heroTitle: "Công cụ miễn phí từ NIEN",
       heroSub:
-        "Các tiện ích gọn nhẹ cho Windows và Android. Không quảng cáo, không cần tài khoản. Chọn app bên dưới để xem link riêng, hướng dẫn cài và thông tin bản quyền.",
+        "Công cụ miễn phí cho trình duyệt, Windows và Android. Không quảng cáo, không cần tài khoản.",
+      learnIntro: "Tự thiết kế hệ thống, mô phỏng lưu lượng và xem điều gì xảy ra khi máy chủ gặp sự cố. Thực hành qua 20 tình huống có hướng dẫn bằng tiếng Việt.",
+      learnInstall: "Không cần cài đặt",
+      learnFree: "Miễn phí",
+      learnStart: "Bắt đầu học",
+      learnOpen: "Mở mô phỏng",
+      learnNotices: "Giấy phép thư viện",
       appsHeading: "Danh sách ứng dụng",
       cardTagline:
         "Điều khiển các AI CLI (Antigravity, Claude Code, Codex) trên Windows từ điện thoại Android qua đường hầm WireGuard P2P mã hoá.",

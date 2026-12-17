@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NIEN — Free Desktop &amp; Mobile Tools</title>
-  <meta name="description" content="Free, lightweight tools for Windows and Android by NIEN." />
+  <title>NIEN — Free Web, Desktop &amp; Mobile Tools</title>
+  <meta name="description" content="Explore system design with nieLearn in your browser or control your PC from Android with nieRemote." />
   <link rel="stylesheet" href="style.css" />
   <script src="theme.js"></script>
   <script src="i18n.js"></script>
@@ -26,7 +26,7 @@
     <section class="hero">
       <h1 data-i18n="heroTitle">Simple, Free Tools by NIEN</h1>
       <p data-i18n="heroSub">
-        Lightweight utilities for Windows and Android. No ads, no accounts. Open any app below for its dedicated link, setup guide, and license details.
+        Free tools for your browser, Windows and Android. No ads or accounts required.
       </p>
     </section>
 
@@ -54,26 +54,30 @@
           </div>
         </article>
 
-        <!--
-        Template for adding another app (create <app-id>/index.html and link it here):
         <article class="card">
           <div class="app-header">
-            <div class="app-icon">★</div>
+            <div class="app-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                <path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/>
+              </svg>
+            </div>
             <div>
-              <h3 class="app-name">App Name</h3>
-              <div class="app-sub">v1.0.0 • MIT License</div>
+              <h3 class="app-name">nieLearn</h3>
+              <div class="app-sub">SystemFlow</div>
             </div>
           </div>
-          <p>Short description of what the app does.</p>
+          <p data-i18n="learnIntro">Build a system, simulate traffic and see what happens when a server fails. Try 20 guided scenarios in Vietnamese.</p>
           <div class="badges">
-            <span class="badge badge-soft">Windows</span>
-            <span class="badge">Free</span>
+            <span class="badge badge-soft">Web</span>
+            <span class="badge badge-soft" data-i18n="learnInstall">No installation</span>
+            <span class="badge" data-i18n="learnFree">Free</span>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="app-id/">View App &amp; Download</a>
+            <a class="btn btn-primary" href="nielearn/#hoc/1" data-i18n="learnStart">Start learning</a>
+            <a class="btn" href="nielearn/" data-i18n="learnOpen">Open simulator</a>
           </div>
+          <small><a href="nielearn/third-party-notices.txt" data-i18n="learnNotices">Third-party licenses</a></small>
         </article>
-        -->
       </div>
     </section>
 
