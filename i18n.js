@@ -9,7 +9,8 @@
       heroTitle: "Simple, Free Tools by NIEN",
       heroSub:
         "Free tools for your browser, Windows and Android. No ads or accounts required.",
-      learnIntro: "Build a system, simulate traffic and see what happens when a server fails. Try 20 guided scenarios in Vietnamese.",
+      learnIntro: "Learn system design in Vietnamese with illustrated lessons and hands-on examples. Then test your understanding in 20 simulated scenarios.",
+      learnPractice: "Practice",
       learnInstall: "No installation",
       learnFree: "Free",
       learnStart: "Start learning",
@@ -67,7 +68,8 @@
       heroTitle: "Công cụ miễn phí từ NIEN",
       heroSub:
         "Công cụ miễn phí cho trình duyệt, Windows và Android. Không quảng cáo, không cần tài khoản.",
-      learnIntro: "Tự thiết kế hệ thống, mô phỏng lưu lượng và xem điều gì xảy ra khi máy chủ gặp sự cố. Thực hành qua 20 tình huống có hướng dẫn bằng tiếng Việt.",
+      learnIntro: "Học thiết kế hệ thống từ cơ bản qua sơ đồ từng bước và ví dụ tương tác. Sau đó thử sức với 20 tình huống mô phỏng có hướng dẫn.",
+      learnPractice: "Thực hành",
       learnInstall: "Không cần cài đặt",
       learnFree: "Miễn phí",
       learnStart: "Bắt đầu học",
